@@ -72,3 +72,5 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+Content/input/Actions/IA_BuildHouse.uasset
+Content/input/Actions/IA_Grab.uasset
