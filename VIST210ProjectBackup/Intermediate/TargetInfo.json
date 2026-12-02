@@ -1,0 +1,19 @@
+{
+	"Targets": [
+		{
+			"Name": "LiveLinkHub",
+			"Path": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.8\\Engine\\Source\\Programs\\LiveLinkHub\\Source\\LiveLinkHub.Target.cs",
+			"Type": "Editor"
+		},
+		{
+			"Name": "UnrealEditor",
+			"Path": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.8\\Engine\\Source\\UnrealEditor.Target.cs",
+			"Type": "Editor"
+		},
+		{
+			"Name": "UnrealGame",
+			"Path": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.8\\Engine\\Source\\UnrealGame.Target.cs",
+			"Type": "Game"
+		}
+	]
+}
